@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vishal Mali – BCA Graduate, Software Developer &amp; Systems Builder" />
+  <title>Vishal Mali – Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ LOADING SCREEN ░░ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">VM</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing Vishal Mali's Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- ░░ CURSOR GLOW ░░ -->
+  <div id="cursor-glow"></div>
+
+  <!-- ░░ SCROLL TO TOP ░░ -->
+  <button id="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <!-- ░░ TOAST CONTAINER ░░ -->
+  <div id="toast-container"></div>
+
+  <!-- ░░ FLOATING SOCIAL ICONS ░░ -->
+  <div class="floating-social">
+    <a href="https://linkedin.com/in/vishal-mali-730405254" target="_blank" rel="noopener" title="LinkedIn">
+      <span>in</span>
+    </a>
+    <a href="https://github.com/vishalmali4315" target="_blank" rel="noopener" title="GitHub">
+      <span>⌥</span>
+    </a>
+    <a href="mailto:vishalmali4315@gmail.com" title="Email">
+      <span>✉</span>
+    </a>
+  </div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">VM<span class="dot">.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active"><span class="nav-icon">🏠</span> Home</a></li>
+        <li><a href="#about" class="nav-link"><span class="nav-icon">👤</span> About</a></li>
+        <li><a href="#skills" class="nav-link"><span class="nav-icon">⚡</span> Skills</a></li>
+        <li><a href="#projects" class="nav-link"><span class="nav-icon">💻</span> Projects</a></li>
+        <li><a href="#education" class="nav-link"><span class="nav-icon">🎓</span> Education</a></li>
+        <li><a href="#contact" class="nav-link"><span class="nav-icon">📬</span> Contact</a></li>
+        <li><a href="#resume" class="nav-link nav-link-resume"><span class="nav-icon">📄</span> Resume</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle theme" title="Toggle Dark/Light">
+          <span id="theme-icon">☀</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile sidebar overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <button class="sidebar-close" id="sidebarClose">✕</button>
+      <ul>
+        <li><a href="#home" class="sidebar-link">🏠 Home</a></li>
+        <li><a href="#about" class="sidebar-link">👤 About</a></li>
+        <li><a href="#skills" class="sidebar-link">⚡ Skills</a></li>
+        <li><a href="#projects" class="sidebar-link">💻 Projects</a></li>
+        <li><a href="#education" class="sidebar-link">🎓 Education</a></li>
+        <li><a href="#contact" class="sidebar-link">📬 Contact</a></li>
+        <li><a href="#resume" class="sidebar-link">📄 Resume</a></li>
+      </ul>
+    </aside>
+  </header>
+
+  <main>
+
+    <!-- ░░ HERO SECTION ░░ -->
+    <section id="home" class="hero">
+      <canvas id="particles"></canvas>
+
+      <div class="hero-content">
+        <p class="hero-greeting fade-in-up">Hello World! 👋 I'm</p>
+        <h1 class="hero-name fade-in-up delay-1">Vishal<br /><span class="accent">Mali</span></h1>
+        <p class="hero-role fade-in-up delay-2">
+          <span id="typed-text"></span><span class="cursor-blink">|</span>
+        </p>
+        <p class="hero-sub fade-in-up delay-3">
+          BCA Graduate · Software Developer · Systems Builder &amp; Database Enthusiast<br />
+          📍 Dudhgaon, Sangli, Maharashtra
+        </p>
+        <div class="hero-cta fade-in-up delay-4">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Hire Me</a>
+          <button id="heroResumeBtn" class="btn btn-ghost">📄 View Resume</button>
+        </div>
+
+        <div class="hero-stats fade-in-up delay-5">
+          <div class="stat">
+            <span class="stat-num counter" data-target="3">0</span>+
+            <span class="stat-label">Featured Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num counter" data-target="14">0</span>+
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num counter" data-target="78">0</span>.4%
+            <span class="stat-label">BCA Score</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+      </div>
+    </section>
+
+    <!-- ░░ ABOUT SECTION ░░ -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Who Am I</span>
+          <h2 class="section-title">About <span class="accent">Me</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-avatar reveal">
+            <div class="avatar-wrapper">
+              <div class="avatar-initials">VM</div>
+              <div class="avatar-ring"></div>
+              <div class="avatar-ring ring-2"></div>
+            </div>
+            <div class="visitor-card">
+              <span class="visitor-icon">👁</span>
+              <div>
+                <p class="visitor-label">Portfolio Views</p>
+                <p class="visitor-count" id="visitorCount">—</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text reveal delay-2">
+            <p class="about-lead">
+              I am a dedicated <strong>Master of Computer Application (MCA)</strong> student at <strong>Rajarambapu Institute of Technology (RIT), Islampur</strong>, and a computer application graduate (BCA, VPIMSR Sangli) with a strong passion for building clean backend systems, computer vision models, and full-stack web architectures.
+            </p>
+            <p>
+              My academic journey began in science at RJSP Dhavli, progressing to my BCA degree where I graduated with a cumulative score of 78.4% (CGPA: 8.42). I am now expanding my competencies with advanced software engineering and deep learning paradigms during my MCA coursework at RIT Islampur. I love turning complex analytical specifications into practical, beautifully animated, and highly responsive digital products.
+            </p>
+            <p>
+              Driven by a positive learning attitude, I am actively seeking roles where I can apply my problem-solving capabilities, database experience, and collaboration skills to help teams achieve complex engineering milestones.
+            </p>
+
+            <div class="about-details">
+              <div class="detail-item"><span>📧</span><a href="mailto:vishalmali4315@gmail.com">vishalmali4315@gmail.com</a></div>
+              <div class="detail-item"><span>📞</span><a href="tel:7249759192">+91 7249759192</a></div>
+              <div class="detail-item"><span>📍</span><span>Dudhgaon, Sangli, Maharashtra, India</span></div>
+              <div class="detail-item"><span>🎓</span><span>MCA Student @ RIT Islampur (BCA Alumnus)</span></div>
+            </div>
+
+            <div class="about-actions">
+              <a href="mailto:vishalmali4315@gmail.com" class="btn btn-primary">Get in Touch</a>
+            </div>
+            <div class="location-map reveal delay-3">
+              <p class="map-label">📍 Address Location – Dudhgaon, Maharashtra</p>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15277.625624976722!2d74.50616147493729!3d16.781297592473634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc117a02cb4ef23%3A0x6e2dfb9fe503ad21!2sDudhgaon%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1716270000000"
+                width="100%"
+                height="240"
+                style="border:0; border-radius: 12px; margin-top: 1rem;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Vishal's Address Location Map">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ SKILLS SECTION ░░ -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I Know</span>
+          <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category reveal">
+            <h3 class="skill-cat-title">⚡ Programming Languages</h3>
+            <div class="skill-bars">
+              <div class="skill-bar-item" data-skill="Java" data-pct="85">
+                <div class="skill-label"><span>Java</span><span class="skill-pct">85%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="Python" data-pct="78">
+                <div class="skill-label"><span>Python</span><span class="skill-pct">78%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="Cpp" data-pct="80">
+                <div class="skill-label"><span>C / C++</span><span class="skill-pct">80%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="DotNet" data-pct="70">
+                <div class="skill-label"><span>.NET Core</span><span class="skill-pct">70%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="PHP" data-pct="75">
+                <div class="skill-label"><span>PHP / Web Scripting</span><span class="skill-pct">75%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category reveal delay-2">
+            <h3 class="skill-cat-title">🌐 Database &amp; Client Technologies</h3>
+            <div class="skill-bars">
+              <div class="skill-bar-item" data-skill="SQL" data-pct="88">
+                <div class="skill-label"><span>SQL / MySQL Database</span><span class="skill-pct">88%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="HTML" data-pct="85">
+                <div class="skill-label"><span>HTML5 / CSS3</span><span class="skill-pct">85%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="JavaScript" data-pct="82">
+                <div class="skill-label"><span>JavaScript &amp; jQuery</span><span class="skill-pct">82%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="Windows" data-pct="90">
+                <div class="skill-label"><span>Windows OS</span><span class="skill-pct">90%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+              <div class="skill-bar-item" data-skill="Linux" data-pct="80">
+                <div class="skill-label"><span>macOS &amp; Ubuntu Linux</span><span class="skill-pct">80%</span></div>
+                <div class="skill-track"><div class="skill-fill"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-badges reveal">
+          <span class="badge">C</span>
+          <span class="badge">C++</span>
+          <span class="badge">Java</span>
+          <span class="badge">Python</span>
+          <span class="badge">.NET</span>
+          <span class="badge">PHP</span>
+          <span class="badge">HTML5</span>
+          <span class="badge">CSS3</span>
+          <span class="badge">JavaScript</span>
+          <span class="badge">jQuery</span>
+          <span class="badge">AJAX</span>
+          <span class="badge">SQL</span>
+          <span class="badge">MySQL</span>
+          <span class="badge">Ubuntu</span>
+          <span class="badge">macOS</span>
+          <span class="badge">Windows</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ PROJECTS SECTION (DYNAMIC USING AJAX) ░░ -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Specification</span>
+          <h2 class="section-title">Asynchronous <span class="accent">Projects</span></h2>
+        </div>
+
+        <!-- Dynamic project containers filled via AJAX -->
+        <div class="projects-grid" id="achievements-list">
+          <div id="ajax-loader">⏳ Communicating with public API (JSONPlaceholder) for async project loading...</div>
+        </div>
+
+        <div class="ajax-demo reveal">
+          <button id="loadQuote" class="btn btn-outline">
+            <span id="quoteBtn-text">✨ Load Inspiration Quote</span>
+            <span id="quoteSpinner" class="spinner hidden"></span>
+          </button>
+          <div id="quoteBox" class="quote-box hidden"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ EDUCATION SECTION ░░ -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Qualifications</span>
+          <h2 class="section-title">Education <span class="accent">Timeline</span></h2>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot">🎓</div>
+            <div class="timeline-card">
+              <div class="timeline-year">July 2025 – Present</div>
+              <h3>Master of Computer Application (MCA)</h3>
+              <p class="timeline-place">Rajarambapu Institute of Technology (RIT), Islampur</p>
+              <p class="timeline-desc">Pursuing master's degree focusing on advanced software systems, enterprise databases, computer vision pipelines, and deep learning algorithms.</p>
+              <div class="timeline-badge excellent">Currently Pursuing</div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal delay-1">
+            <div class="timeline-dot">🎓</div>
+            <div class="timeline-card">
+              <div class="timeline-year">July 2022 – June 2025</div>
+              <h3>Bachelor of Computer Application (BCA)</h3>
+              <p class="timeline-place">VPIMSR Sangli, Maharashtra</p>
+              <p class="timeline-desc">Specialized in application development, advanced databases, Object-Oriented paradigms, and client programming.</p>
+              <div class="timeline-badge good">CGPA: 8.42 (78.4%)</div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal delay-2">
+            <div class="timeline-dot">🏫</div>
+            <div class="timeline-card">
+              <div class="timeline-year">May 2021 – May 2022</div>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="timeline-place">RJSP Dhavli, Maharashtra</p>
+              <p class="timeline-desc">Completed 12th board examinations focused on Science stream, preparing for technology studies.</p>
+              <div class="timeline-badge">67.68% (Science)</div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal delay-3">
+            <div class="timeline-dot">📗</div>
+            <div class="timeline-card">
+              <div class="timeline-year">May 2019 – March 2020</div>
+              <h3>Secondary School Certificate (SSC)</h3>
+              <p class="timeline-place">BKVD Dudhgaon, Sangli, Maharashtra</p>
+              <p class="timeline-desc">Excelled in secondary examinations, establishing strong fundamental mathematical and logical concepts.</p>
+              <div class="timeline-badge excellent">87.20%</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ HOBBIES & BEHAVIORAL ATTRIBUTES ░░ -->
+    <section id="hobbies" class="section hobbies-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Core Strengths</span>
+          <h2 class="section-title">Behavioral &amp; <span class="accent">Attributes</span></h2>
+        </div>
+
+        <div class="hobbies-grid reveal">
+          <div class="hobby-card">
+            <div class="hobby-icon">💡</div>
+            <div class="hobby-name">Problem-solving</div>
+            <div class="hobby-desc">Driven to dissect engineering bottlenecks into structural elements. I design solutions with clarity, thorough debugging, and an optimization-oriented mindset.</div>
+          </div>
+          <div class="hobby-card">
+            <div class="hobby-icon">👥</div>
+            <div class="hobby-name">Team Work</div>
+            <div class="hobby-desc">Collaborate fluidly inside cross-functional environments. I support code sharing, maintain constructive engineering communications, and respect timeline structures.</div>
+          </div>
+          <div class="hobby-card">
+            <div class="hobby-icon">⭐</div>
+            <div class="hobby-name">Positive Attitude</div>
+            <div class="hobby-desc">Enthusiastic about learning new frameworks and libraries. I maintain resilient learning drive and optimistic perspective even under stressful deployment constraints.</div>
+          </div>
+          <div class="hobby-card">
+            <div class="hobby-icon">🗣</div>
+            <div class="hobby-name">Languages</div>
+            <div class="hobby-desc">Fluent in English, Marathi, and Hindi. Ready to adapt to multi-regional project communications and corporate workspaces.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ RESUME VIEW ARTIFACT ░░ -->
+    <section id="resume" class="section resume-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Credentials doc</span>
+          <h2 class="section-title">My <span class="accent">Resume</span></h2>
+          <p class="section-subtitle">Fully structured, printable view of qualifications, projects, and strengths.</p>
+        </div>
+
+        <div class="resume-actions reveal">
+          <button id="showResumeBtn" class="btn btn-primary btn-lg">
+            <span class="btn-icon">👁</span> Show Resume
+          </button>
+          <a id="downloadResumeBtn" href="#" class="btn btn-outline btn-lg">
+            <span class="btn-icon">⬇</span> Download Resume
+          </a>
+        </div>
+
+        <div id="resumeViewer" class="resume-viewer hidden">
+          <div class="resume-toolbar">
+            <span class="resume-toolbar-title">📄 Vishal Mali — Professional Resume</span>
+            <div class="resume-toolbar-actions">
+              <button id="printResumeBtn" class="toolbar-btn">🖨 Print Resume</button>
+              <button id="closeResumeBtn" class="toolbar-btn toolbar-btn-close">✕ Close</button>
+            </div>
+          </div>
+
+          <div class="resume-card" id="resumeCard">
+            <div class="rc-header">
+              <div class="rc-avatar">VM</div>
+              <div class="rc-header-info">
+                <h1 class="rc-name">Vishal Mali</h1>
+                <p class="rc-role">BCA Graduate · Systems &amp; Web Developer</p>
+                <div class="rc-contacts">
+                  <span>📍 Dudhgaon, Sangli, Maharashtra</span>
+                  <span>📞 +91 7249759192</span>
+                  <span>📧 vishalmali4315@gmail.com</span>
+                  <span>🔗 <a href="https://linkedin.com/in/vishal-mali-730405254" target="_blank">LinkedIn</a></span>
+                  <span>⌥ <a href="https://github.com/vishalmali4315" target="_blank">GitHub</a></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="rc-body">
+              <div class="rc-section">
+                <h2 class="rc-section-title">🎯 Career Objective</h2>
+                <p class="rc-text">
+                  Enthusiastic and goal-oriented Computer Application Graduate (BCA) seeking an entry-level position as a Software Engineer, Web Developer, or Database Developer to apply coding skills, positive learning attitudes, and teamwork capacities in high-growth organizational assignments.
+                </p>
+              </div>
+
+              <div class="rc-two-col">
+                <div class="rc-left">
+                  <div class="rc-section">
+                    <h2 class="rc-section-title">🎓 Education</h2>
+                    <div class="rc-edu-item">
+                      <div class="rc-edu-top"><strong>MCA</strong><span class="rc-badge excellent">Pursuing</span></div>
+                      <p class="rc-edu-place">RIT Islampur</p>
+                      <p class="rc-edu-year">July 2025 - Present</p>
+                    </div>
+                    <div class="rc-edu-item">
+                      <div class="rc-edu-top"><strong>BCA</strong><span class="rc-badge good">CGPA: 8.42</span></div>
+                      <p class="rc-edu-place">VPIMSR Sangli</p>
+                      <p class="rc-edu-year">July 2022 - June 2025</p>
+                    </div>
+                    <div class="rc-edu-item">
+                      <div class="rc-edu-top"><strong>Class XII (HSC)</strong><span class="rc-badge">67.68%</span></div>
+                      <p class="rc-edu-place">RJSP Dhavli</p>
+                      <p class="rc-edu-year">May 2021 - May 2022</p>
+                    </div>
+                    <div class="rc-edu-item">
+                      <div class="rc-edu-top"><strong>Class X (SSC)</strong><span class="rc-badge excellent">87.20%</span></div>
+                      <p class="rc-edu-place">BKVD Dudhgaon</p>
+                      <p class="rc-edu-year">May 2019 - March 2020</p>
+                    </div>
+                  </div>
+
+                  <div class="rc-section">
+                    <h2 class="rc-section-title">⚡ Technical Skills</h2>
+                    <div class="rc-skill-group">
+                      <p class="rc-skill-label">Programming</p>
+                      <div class="rc-pills">
+                        <span>C</span><span>C++</span><span>Java</span><span>Python</span><span>.NET Core</span><span>PHP</span>
+                      </div>
+                    </div>
+                    <div class="rc-skill-group">
+                      <p class="rc-skill-label">Web Technologies</p>
+                      <div class="rc-pills">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>jQuery</span><span>AJAX</span>
+                      </div>
+                    </div>
+                    <div class="rc-skill-group">
+                      <p class="rc-skill-label">Databases &amp; OS</p>
+                      <div class="rc-pills">
+                        <span>SQL</span><span>MySQL</span><span>Windows</span><span>macOS</span><span>Ubuntu</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="rc-right">
+                  <div class="rc-section">
+                    <h2 class="rc-section-title">💻 Projects</h2>
+                    <div class="rc-project">
+                      <div class="rc-project-top">
+                        <h3>🧠 Emotify: Emotion Music Recommender</h3>
+                        <div class="rc-pills"><span>ReactJS</span><span>Flask</span><span>TensorFlow</span><span>OpenCV</span></div>
+                      </div>
+                      <ul class="rc-bullets">
+                        <li>Automatically detects human expressions (7 emotions) in real time via webcam.</li>
+                        <li>Built OpenCV stream processing 30 frames with a majority-vote noise filter.</li>
+                        <li>Trained CNN model achieving 72% FER validation accuracy, mapping mood triggers to YouTube.</li>
+                        <li>Engineered dashboard tracking local storage logs and personal override options.</li>
+                      </ul>
+                    </div>
+                    <div class="rc-project">
+                      <div class="rc-project-top">
+                        <h3>💉 Blood Bank Management System</h3>
+                        <div class="rc-pills"><span>C++</span><span>.NET</span><span>SQL</span></div>
+                      </div>
+                      <ul class="rc-bullets">
+                        <li>Developed a mini-management application to automate collection operations.</li>
+                        <li>Modules to track real-time recipient and donor record transactions.</li>
+                        <li>Integrated secure database pipelines to ensure rapid, indexed search retrievals.</li>
+                      </ul>
+                    </div>
+                    <div class="rc-project">
+                      <div class="rc-project-top">
+                        <h3>🔧 GoMechanic Portal</h3>
+                        <div class="rc-pills"><span>PHP</span><span>MySQL</span><span>HTML</span><span>JS</span></div>
+                      </div>
+                      <ul class="rc-bullets">
+                        <li>Web-matching platform linking localized customers to qualified mechanics.</li>
+                        <li>Engineered distinct structural panels: Admin control, Customer console, and Mechanic panel.</li>
+                        <li>Enabled rapid database allocations and client communication flows.</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="rc-section">
+                    <h2 class="rc-section-title">🌟 Behavioral Strengths</h2>
+                    <ul class="rc-bullets">
+                      <li>Highly developed analytical and problem-solving drive.</li>
+                      <li>Proven teamwork capabilities and seamless corporate alignment.</li>
+                      <li>Passionate about modular code structures and system indices.</li>
+                      <li>Multilingual communication: English, Marathi, Hindi.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="rc-footer">
+              <p>References available upon request &nbsp;|&nbsp; portfolio: <a href="#home">vishalmali.dev</a></p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ░░ CONTACT SECTION ░░ -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Let's Talk</span>
+          <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-intro">
+              I am open to Entry-Level Software Engineering roles, Frontend/Backend Developer internships, or Database Administration assignments. Connect using the form, or reach out directly!
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <div class="cc-icon">📧</div>
+                <div>
+                  <p class="cc-label">Email</p>
+                  <a href="mailto:vishalmali4315@gmail.com" class="cc-value">vishalmali4315@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="cc-icon">📞</div>
+                <div>
+                  <p class="cc-label">Phone</p>
+                  <a href="tel:7249759192" class="cc-value">+91 7249759192</a>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="cc-icon">📍</div>
+                <div>
+                  <p class="cc-label">Location</p>
+                  <span class="cc-value">Dudhgaon, Tal-Miraj, Sangli, India</span>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="cc-icon">🔗</div>
+                <div>
+                  <p class="cc-label">LinkedIn</p>
+                  <a href="https://linkedin.com/in/vishal-mali-730405254" target="_blank" class="cc-value">Vishal Mali</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper reveal delay-2">
+            <form id="contactForm" novalidate action="https://formspree.io/f/xvonzgkw" method="POST">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">Full Name *</label>
+                  <input type="text" id="fname" name="name" placeholder="John Doe" />
+                  <span class="form-error" id="fname-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="femail">Email Address *</label>
+                  <input type="email" id="femail" name="email" placeholder="john@example.com" />
+                  <span class="form-error" id="femail-error"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="fsubject">Subject *</label>
+                <input type="text" id="fsubject" name="subject" placeholder="Mini Project Discussion" />
+                <span class="form-error" id="fsubject-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="fmessage">Message *</label>
+                <textarea id="fmessage" name="message" rows="5" placeholder="Tell me about your project or opportunity..."></textarea>
+                <span class="form-error" id="fmessage-error"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="formSubmitBtn">
+                <span id="submitText">Send Message 🚀</span>
+                <span class="spinner hidden" id="formSpinner"></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <div class="footer-logo">VM<span class="dot">.</span></div>
+          <p>BCA Graduate · Systems &amp; Web Developer<br />Database Enthusiast</p>
+          <div class="footer-social">
+            <a href="https://linkedin.com/in/vishal-mali-730405254" target="_blank">in</a>
+            <a href="https://github.com/vishalmali4315" target="_blank">⌥</a>
+            <a href="mailto:vishalmali4315@gmail.com">✉</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#hobbies">Strengths</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Core Tech</h4>
+          <ul>
+            <li><span>Java &amp; C/C++</span></li>
+            <li><span>Python &amp; .NET</span></li>
+            <li><span>SQL &amp; MySQL</span></li>
+            <li><span>HTML5 &amp; CSS3</span></li>
+            <li><span>JS, jQuery &amp; AJAX</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Direct Contact</h4>
+          <ul>
+            <li><a href="mailto:vishalmali4315@gmail.com">vishalmali4315@gmail.com</a></li>
+            <li><a href="tel:7249759192">+91 7249759192</a></li>
+            <li><span>Sangli, Maharashtra</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Vishal Mali. All Rights Reserved. Crafted with ❤️ &amp; JavaScript.</p>
+        <button class="footer-top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to Top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Main JS -->
+  <script src="app.js"></script>
+</body>
+</html>
