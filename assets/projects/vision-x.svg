@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".55" stop-color="#10233e"/><stop offset="1" stop-color="#164e63"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17253a"/><stop offset="1" stop-color="#0d1728"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#020617" flood-opacity=".42"/></filter>
+  </defs>
+  <rect width="1440" height="960" fill="url(#bg)"/>
+  <circle cx="1220" cy="170" r="220" fill="#38bdf8" opacity=".07"/>
+  <circle cx="190" cy="820" r="260" fill="#2563eb" opacity=".08"/>
+  <rect x="82" y="70" width="1276" height="820" rx="34" fill="url(#panel)" stroke="#35516f" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="82" y="70" width="1276" height="92" rx="34" fill="#0b1322"/>
+  <rect x="82" y="128" width="1276" height="34" fill="#0b1322"/>
+  <circle cx="132" cy="116" r="10" fill="#38bdf8"/><circle cx="164" cy="116" r="10" fill="#2563eb"/><circle cx="196" cy="116" r="10" fill="#60a5fa"/>
+  <text x="242" y="125" fill="#e6f4ff" font-family="Arial" font-size="30" font-weight="700">VISION X</text>
+  <rect x="119" y="194" width="780" height="655" rx="22" fill="#08111d" stroke="#263e5a"/>
+  <rect x="145" y="220" width="728" height="48" rx="12" fill="#12243a"/>
+  <circle cx="174" cy="244" r="7" fill="#22c55e"/><text x="194" y="252" fill="#94a3b8" font-family="Arial" font-size="18">Live attendance camera</text>
+  <rect x="145" y="290" width="728" height="505" rx="14" fill="#0d1d31"/>
+  <g opacity=".15" stroke="#60a5fa" stroke-width="2">
+    <path d="M145 420h728M145 550h728M145 680h728"/>
+    <path d="M330 290v505M510 290v505M690 290v505"/>
+  </g>
+  <g fill="none" stroke="#38bdf8" stroke-width="8">
+    <path d="M278 520V414a96 96 0 0 1 192 0v106"/>
+    <path d="M278 414h192M278 520h192"/>
+  </g>
+  <circle cx="374" cy="438" r="44" fill="#dbeafe" opacity=".92"/>
+  <circle cx="358" cy="430" r="6" fill="#0f172a"/><circle cx="390" cy="430" r="6" fill="#0f172a"/>
+  <path d="M350 458c16 17 32 17 48 0" fill="none" stroke="#0f172a" stroke-width="7" stroke-linecap="round"/>
+  <g fill="none" stroke="#22d3ee" stroke-width="7">
+    <path d="M626 648V542a96 96 0 0 1 192 0v106"/><path d="M626 542h192M626 648h192"/>
+  </g>
+  <rect x="938" y="194" width="383" height="655" rx="22" fill="#101e31" stroke="#263e5a"/>
+  <text x="978" y="246" fill="#f8fafc" font-family="Arial" font-size="24" font-weight="700">Attendance Overview</text>
+  <rect x="978" y="276" width="303" height="112" rx="16" fill="#132a43"/>
+  <text x="1004" y="316" fill="#93c5fd" font-family="Arial" font-size="16">Students detected</text>
+  <text x="1004" y="361" fill="#fff" font-family="Arial" font-size="42" font-weight="700">48</text>
+  <text x="1202" y="354" fill="#22c55e" font-family="Arial" font-size="16">+6 today</text>
+  <g font-family="Arial">
+    <rect x="978" y="414" width="303" height="82" rx="14" fill="#11291f" stroke="#1f7a52"/><circle cx="1012" cy="455" r="14" fill="#22c55e"/><text x="1038" y="449" fill="#e6fffa" font-size="17" font-weight="700">Aarav Patil</text><text x="1038" y="472" fill="#86efac" font-size="14">Present · 09:12 AM</text>
+    <rect x="978" y="512" width="303" height="82" rx="14" fill="#11291f" stroke="#1f7a52"/><circle cx="1012" cy="553" r="14" fill="#22c55e"/><text x="1038" y="547" fill="#e6fffa" font-size="17" font-weight="700">Diya Sharma</text><text x="1038" y="570" fill="#86efac" font-size="14">Present · 09:14 AM</text>
+    <rect x="978" y="610" width="303" height="82" rx="14" fill="#11231f" stroke="#315546"/><circle cx="1012" cy="651" r="14" fill="#38bdf8"/><text x="1038" y="645" fill="#e6fffa" font-size="17" font-weight="700">Rahul Deshmukh</text><text x="1038" y="668" fill="#7dd3fc" font-size="14">Processing</text>
+  </g>
+</svg>
