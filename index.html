@@ -17,7 +17,12 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <span class="preloader-mark">VM</span>
+    <span class="preloader-track"><span id="preloaderProgress"></span></span>
+  </div>
   <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
 
   <header class="site-header" id="navbar">
     <nav class="nav-shell" aria-label="Primary navigation">
@@ -48,6 +53,8 @@
     <section class="hero section" id="home">
       <div class="hero-orb hero-orb-one"></div>
       <div class="hero-orb hero-orb-two"></div>
+      <div class="hero-shape hero-shape-cube" aria-hidden="true"></div>
+      <div class="hero-shape hero-shape-ring" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy reveal">
           <p class="eyebrow">Hi, I'm Vishal Mali</p>

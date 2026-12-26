@@ -5,6 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const navLinks = [...document.querySelectorAll(".nav-link")];
   const backToTop = document.getElementById("backToTop");
   const toastRegion = document.getElementById("toastRegion");
+  const scrollProgress = document.getElementById("scrollProgress");
 
   function showToast(message) {
     const toast = document.createElement("div");
@@ -51,6 +52,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const scrollY = window.scrollY;
     header.classList.toggle("scrolled", scrollY > 12);
     backToTop.classList.toggle("visible", scrollY > 500);
+    if (scrollProgress) {
+      const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollableHeight > 0 ? scrollY / scrollableHeight : 0;
+      scrollProgress.style.transform = `scaleX(${Math.min(1, Math.max(0, progress))})`;
+    }
 
     let activeId = "home";
     document.querySelectorAll("main section[id]").forEach((section) => {
@@ -208,6 +214,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderProjects();
   renderCertificates();
   typeRoles();
+  initMotionEffects();
   initRevealAnimations();
   updateScrollState();
 });

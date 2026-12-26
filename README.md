@@ -2,6 +2,10 @@
 
 A responsive, light-theme developer portfolio built with HTML, CSS, and vanilla JavaScript.
 
+The site uses lightweight CSS and vanilla JavaScript for the page loader, scroll progress,
+scroll reveals, hero spotlight, floating shapes, and pointer-based card and button effects.
+No build step or animation-library dependency is required.
+
 ## Run locally
 
 ```powershell
